@@ -1,10 +1,11 @@
-# Hi, I'm Sai Kiran Avvaru
+# Hey, I'm Sai Kiran 👋
 
-I'm a B.Tech Computer Science Engineering student interested in backend and full-stack development. I enjoy building practical web applications and learning how their APIs, data, and user experiences fit together.
+I'm a B.Tech Computer Science Engineering student who likes building useful web apps and learning how the frontend, backend, and data fit together. I'm especially interested in backend and full-stack development.
 
 ## Featured project
 
 ### [PrepPilot 1.0](https://prep-pilot.pages.dev/)
+
 An AI-assisted interview preparation platform for structured learning, technical assessments, answer feedback, resume management, and progress tracking.
 
 [Public product showcase](https://github.com/saikiranavvaru/PrepPilot) · [Live application](https://prep-pilot.pages.dev/)
@@ -14,7 +15,7 @@ An AI-assisted interview preparation platform for structured learning, technical
 - **Languages:** JavaScript
 - **Frontend:** React, React Router, Vite, Tailwind CSS
 - **Backend:** Node.js, Express, REST APIs
-- **Data:** PostgreSQL, Prisma
+- **Data:** PostgreSQL; Prisma in practice projects
 - **Tools and platforms:** Git, Docker, Cloudflare, Render, Neon
 - **Integrations:** Google Identity Services, Google Gemini, Brevo
 
@@ -28,5 +29,3 @@ An AI-assisted interview preparation platform for structured learning, technical
 
 - [LinkedIn](https://www.linkedin.com/in/sai-kiran-avvaru)
 - [GitHub](https://github.com/saikiranavvaru)
-
-My GitHub profile also shows my public repository and contribution activity.
