@@ -1,6 +1,6 @@
-# Hey, I'm Sai Kiran 👋
+# I'm Sai Kiran Avvaru
 
-I'm a B.Tech Computer Science Engineering student who likes building useful web apps and learning how the frontend, backend, and data fit together. I'm especially interested in backend and full-stack development.
+I'm a B.Tech Computer Science Engineering student focused on backend and full-stack development. I learn by building useful web apps and working across APIs, databases, and product experience.
 
 ## Featured project
 
