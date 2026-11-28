@@ -24,4 +24,9 @@ An AI-assisted interview preparation platform for structured learning, technical
 - [Backend Web Development assignments](https://github.com/saikiranavvaru/Backend-Web-Development-ByMe) — Node.js and Express learning assignments.
 - [Filtering and sorting starter](https://github.com/saikiranavvaru/threadbase-filtering-sorting-starter) — a React, Express, Prisma, and PostgreSQL practice project.
 
-I keep my GitHub profile as the live record of my public projects and contribution activity. For professional contact or collaboration, please reach out through my [GitHub profile](https://github.com/saikiranavvaru).
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/sai-kiran-avvaru)
+- [GitHub](https://github.com/saikiranavvaru)
+
+My GitHub profile also shows my public repository and contribution activity.
